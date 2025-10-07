@@ -1,0 +1,64 @@
+
+* {
+  box-sizing: border-box;
+  font-family: Helvetica, sans-serif,
+}
+
+body {
+  background-color: gray;
+  margin: 20px;
+  position: relative;
+}
+
+header {
+  background-color: yellow;
+  color: red;
+  text-align: center;
+  padding: 10px;
+}
+
+.intro {
+  background-color:blue;
+  border-left: 5px solid black;
+  border-top: 5px solid black;
+  padding: 10px;
+  margin-bottom: 15px;
+}
+
+#career {
+  background-color: brown;
+  border-right: 4px solid black;
+  padding: 10px;
+  margin: 15px 0;
+}
+
+p, li {
+  color: lightblue;
+  font-size: 16px;
+}
+
+.songs {
+  background-color: red;
+  border: 3px solid black;
+  padding: 10px;
+  margin: 10px;
+}
+
+.influence {
+  background-color: green;
+  border: 3px solid firebrick;
+  padding: 10px;
+  margin-top: 10px;
+}
+
+h2 {
+  color: violet;
+  text-transform: uppercase;
+}
+
+footer {
+  background-color: black;
+  text-align: center;
+  padding: 10px;
+  margin-top: 20px;
+}
